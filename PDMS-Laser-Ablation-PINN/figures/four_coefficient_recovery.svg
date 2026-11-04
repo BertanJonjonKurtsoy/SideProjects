@@ -1,1 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="385" viewBox="0 0 880 385"><rect width="100%" height="100%" fill="#fff"/><style>text{font-family:Arial,sans-serif;fill:#222}.title{font-size:22px;font-weight:bold}.label{font-size:15px}.small{font-size:12px}</style><text x="26" y="35" class="title">Four-coefficient PINN: synthetic recovery</text><text x="26" y="58" class="small">Planted amplitudes vs PINN estimates; numerical differences are nearly invisible at this scale.</text><path d="M80 260 H855" stroke="#666"/><text class="label" x="195" y="353" text-anchor="middle">aH1</text><rect x="151" y="124.39999999999998" width="42" height="145.60000000000002" fill="#225d99"/><rect x="199" y="124.39999999999998" width="42" height="145.60000000000002" fill="#23a38a"/><text class="label" x="370" y="353" text-anchor="middle">aH2</text><rect x="326" y="166" width="42" height="104" fill="#225d99"/><rect x="374" y="166.0052" width="42" height="103.9948" fill="#23a38a"/><text class="label" x="545" y="353" text-anchor="middle">aT1</text><rect x="501" y="160.8" width="42" height="109.2" fill="#225d99"/><rect x="549" y="160.7948" width="42" height="109.2052" fill="#23a38a"/><text class="label" x="720" y="353" text-anchor="middle">aT2</text><rect x="676" y="270" width="42" height="83.2" fill="#225d99"/><rect x="724" y="270" width="42" height="83.1948" fill="#23a38a"/><rect x="28" y="70" width="16" height="16" fill="#225d99"/><text x="51" y="83" class="small">Planted</text><rect x="140" y="70" width="16" height="16" fill="#23a38a"/><text x="163" y="83" class="small">PINN estimate</text><text x="27" y="377" class="small">aT2 is negative (extends below zero line); max coefficient relative error 0.007%.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="515" viewBox="0 0 900 515" role="img" aria-labelledby="chartTitle chartDescription">
+<title id="chartTitle">Four-coefficient PINN synthetic recovery</title>
+<desc id="chartDescription">Known and PINN-estimated coefficients for aH1, aH2, aT1 and aT2. The first three are positive. aT2 is negative and extends below the zero baseline. All x-axis labels are below the bars.</desc>
+<rect width="900" height="515" fill="#ffffff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#222}.title{font-size:22px;font-weight:700}.subtitle{font-size:13px;fill:#566271}.legend{font-size:13px}.tick{font-size:13px;fill:#566271}.category{font-size:16px;font-weight:600}.note{font-size:13px;fill:#475569}.axis{font-size:13px;fill:#394b5d}</style>
+<text class="title" x="35" y="37">Four-coefficient PINN: synthetic recovery</text>
+<text class="subtitle" x="35" y="61">Planted coefficients versus neural-network estimates (dimensionless amplitudes)</text>
+<rect x="38" y="81" width="17" height="17" fill="#225d99"/><text class="legend" x="64" y="95">Planted</text>
+<rect x="159" y="81" width="17" height="17" fill="#23a38a"/><text class="legend" x="185" y="95">PINN estimate</text>
+<text class="axis" x="20" y="300" text-anchor="middle" transform="rotate(-90 20 300)">Coefficient amplitude</text>
+<line x1="113" y1="150" x2="863" y2="150" stroke="#dde4eb" stroke-width="1"/><text class="tick" x="96" y="155" text-anchor="end">0.3</text>
+<line x1="113" y1="205" x2="863" y2="205" stroke="#dde4eb" stroke-width="1"/><text class="tick" x="96" y="210" text-anchor="end">0.2</text>
+<line x1="113" y1="260" x2="863" y2="260" stroke="#dde4eb" stroke-width="1"/><text class="tick" x="96" y="265" text-anchor="end">0.1</text>
+<line x1="113" y1="315" x2="863" y2="315" stroke="#5b6570" stroke-width="1.6"/><text class="tick" x="96" y="320" text-anchor="end">0.0</text>
+<line x1="113" y1="370" x2="863" y2="370" stroke="#dde4eb" stroke-width="1"/><text class="tick" x="96" y="375" text-anchor="end">-0.1</text>
+<line x1="113" y1="425" x2="863" y2="425" stroke="#dde4eb" stroke-width="1"/><text class="tick" x="96" y="430" text-anchor="end">-0.2</text>
+<rect x="162" y="161.000" width="42" height="154.000" fill="#225d99"/>
+<rect x="216" y="161.000" width="42" height="154.000" fill="#23a38a"/>
+<text class="category" x="210" y="458" text-anchor="middle">aH1</text>
+<rect x="348" y="205.000" width="42" height="110.000" fill="#225d99"/>
+<rect x="402" y="205.005" width="42" height="109.995" fill="#23a38a"/>
+<text class="category" x="396" y="458" text-anchor="middle">aH2</text>
+<rect x="534" y="199.500" width="42" height="115.500" fill="#225d99"/>
+<rect x="588" y="199.495" width="42" height="115.505" fill="#23a38a"/>
+<text class="category" x="582" y="458" text-anchor="middle">aT1</text>
+<rect x="720" y="315.000" width="42" height="88.000" fill="#225d99"/>
+<rect x="774" y="315.000" width="42" height="87.995" fill="#23a38a"/>
+<text class="category" x="768" y="458" text-anchor="middle">aT2</text>
+<text class="note" x="35" y="496">aT2 is negative and extends below zero. Maximum reported relative coefficient error: 0.007%.</text>
+</svg>

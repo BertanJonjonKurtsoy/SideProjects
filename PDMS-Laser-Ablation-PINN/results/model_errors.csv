@@ -1,0 +1,5 @@
+evaluation,mae_um,rmse_um,remarks
+Original reported FDTD,3.778,3.887,nine experimental conditions
+Empirical ridge LOOCV,0.655,0.780,nine distinct held-out fits
+Neural depth correction LOOCV,0.718,0.813,nine distinct held-out fits
+Task B1 assumed forward model,15.353,16.108,not a calibrated ablation model

@@ -1,0 +1,5 @@
+parameter,planted,estimated_rounded,relative_error_percent
+aH1,0.28,0.28,0.000
+aH2,0.20,0.19999,0.003
+aT1,0.21,0.21001,0.004
+aT2,-0.16,-0.15999,0.007

@@ -10,6 +10,7 @@ A **2D finite-difference time-domain (FDTD)** simulation of pulsed-laser interac
 
 - [MATLAB source code](matlab/Kurtsoys_2d_laser_fdtd_v2.m) — complete simulation, including locally defined functions.
 - [Technical report and reported results](docs/Technical_Report.md) — parameters, numerical comparisons, limitations, and references.
+- [Results (PNG figures)](results/) — five MATLAB plot filenames and upload location (image files pending).
 
 The script writes its computed outputs to a **`Results_V2/`** directory beside the `.m` file. That generated directory is **not included in this initial GitHub upload**; run the script locally to produce it.
 

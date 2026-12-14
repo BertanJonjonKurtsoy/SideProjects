@@ -11,8 +11,6 @@ A **2D finite-difference time-domain (FDTD)** simulation of pulsed-laser interac
 - [MATLAB source code](matlab/Kurtsoys_2d_laser_fdtd_v2.m) — complete simulation, including locally defined functions.
 - [Technical report and reported results](docs/Technical_Report.md) — parameters, numerical comparisons, limitations, and references.
 - [Results (PNG figures)](results/) — four report-extracted simulation figure PNGs, with previews.
-- [Handoff — overview](handoff_overview.md) — light explanation of what Bertan did and why.
-- [Handoff — technical](handoff_technical.md) — complete equations, algorithms, parameters, outputs, and limitations.
 
 The script writes its computed outputs to a **`Results_V2/`** directory beside the `.m` file. The GitHub [results/](results/) directory contains four cropped figures from the uploaded course report; **the original MATLAB-generated `Results_V2/` data files have not been uploaded**. Run the script locally to reproduce them.
 

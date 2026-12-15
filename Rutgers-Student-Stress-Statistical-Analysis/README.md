@@ -1,4 +1,4 @@
-# Rutgers Student Stress Analysis
+# Rutgers Student Stress Statistical Analysis
 
 **IE 320 • Rutgers University–New Brunswick • Fall 2026**
 

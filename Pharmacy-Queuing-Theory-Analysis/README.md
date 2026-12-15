@@ -1,4 +1,4 @@
-# Pharmacy Queueing Analysis — M/M/1 vs. M/G/1
+# Pharmacy Queuing Theory Analysis — M/M/1 vs. M/G/1
 
 **Industrial engineering team project • Fall 2026**
 

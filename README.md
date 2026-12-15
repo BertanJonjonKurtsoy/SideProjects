@@ -28,8 +28,8 @@ Heat-transfer modeling and PINN-based coefficient recovery and discrepancy analy
 
 ## Industrial engineering and operations research
 
-- **[Rutgers Student Stress Analysis](Rutgers-Student-Stress-Analysis/)** — Survey of 162 students, statistical testing, and regression analysis to examine factors associated with stress. [Presentation](Rutgers-Student-Stress-Analysis/Rutgers_Stress_Research_Presentation.pptx)
-- **[Pharmacy Queueing Analysis](Pharmacy-Queueing-Analysis/)** — Compared M/M/1 and M/G/1 models using observed pharmacy pickup-counter data to evaluate waiting times and staffing. [Presentation](Pharmacy-Queueing-Analysis/QueuingProject_MM1Jits.pptx)
+- **[Rutgers Student Stress Statistical Analysis](Rutgers-Student-Stress-Statistical-Analysis/)** — Survey of 162 students, statistical testing, and regression analysis to examine factors associated with stress. [Presentation](Rutgers-Student-Stress-Statistical-Analysis/Rutgers_Stress_Research_Presentation.pptx)
+- **[Pharmacy Queuing Theory Analysis](Pharmacy-Queuing-Theory-Analysis/)** — Compared M/M/1 and M/G/1 models using observed pharmacy pickup-counter data to evaluate waiting times and staffing. [Presentation](Pharmacy-Queuing-Theory-Analysis/QueuingProject_MM1Jits.pptx)
 
 ## Other projects
 

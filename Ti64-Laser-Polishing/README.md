@@ -4,6 +4,11 @@
 **Course:** Advanced Manufacturing Processes — Rutgers University, Fall 2026  
 **Focus:** MATLAB thermal FEM, laser polishing, capillary surface smoothing, numerical verification, roughness metrology.
 
+## Project report and presentation
+
+- **[Final technical report (PDF)](docs/Ti64_laser_polishing_report_final.pdf)**
+- **[Final project presentation (PowerPoint)](docs/Ti64_Laser_Polishing_Presentation_v4.pptx)**
+
 ## Project objective
 
 Bertan investigated whether pulsed laser polishing could improve the surface finish of additively manufactured Ti-6Al-4V and approach a provisional areal surface roughness target of **Sa = 1–2 µm**. Rather than assuming that melting guarantees a smooth surface, he combined a thermal model with an explicit surface-response calculation and tested the effect of starting topography, processing conditions, and roughness filtering.
@@ -35,14 +40,14 @@ These findings are from the final report. Material absorptivity (0.35), beam rad
 
 ## Project materials
 
-**Source provided with this project:** two separate MATLAB workflows, numerical result files, a 23-page technical report, and a final presentation. **GitHub currently contains documentation and two small MATLAB entry/configuration files; the full upload-ready archive is distributed separately.**
+**Source provided with this project:** two separate MATLAB workflows, numerical result files, a 23-page technical report, and a final presentation. **GitHub contains the final technical report, presentation, documentation, and two small MATLAB entry/configuration files; the full code/results archive is distributed separately.**
 
 - **Original thermal FEM workflow:** `2_matlab_original_model/` contains `START_HERE.m`, `project_config.m`, and `run_project.m`.
 - **Realistic surface workflow:** `3_matlab_realistic_surface/` contains `realistic_surface_analysis.m`, `realistic_surface_config.m`, three measured-map CSV inputs, comparison CSVs, and reproducibility notes.
 - **Figures / data:** `4_results_and_figures/` includes thermal trajectories, melt cross sections, surface maps, and roughness comparisons.
-- **Technical reports:** the final PDF and presentation are provided as separate project materials.
+- **Technical documents:** [Final report](docs/Ti64_laser_polishing_report_final.pdf) and [final presentation](docs/Ti64_Laser_Polishing_Presentation_v4.pptx).
 
-> **Repository upload status:** The narrative and documentation are published here. The two large main MATLAB solvers, original PNGs, measured height-map CSVs, PDF report, and presentation have not yet been uploaded to this GitHub directory. The provided project ZIP in the assignment conversation contains the code/results. The entry point in `matlab/` will not run until `run_project.m` is added.
+> **Repository upload status:** The narrative and documentation are published here. The two large main MATLAB solvers, original PNGs, and measured height-map CSVs have not yet been uploaded to this GitHub directory. The provided project ZIP in the assignment conversation contains the code/results. The entry point in `matlab/` will not run until `run_project.m` is added.
 
 ## Suggested figures
 

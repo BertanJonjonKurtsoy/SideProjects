@@ -6,12 +6,15 @@ A portfolio of **physics-based modeling, laser-material interactions, scientific
 
 | Project | Methods | Explore |
 |---|---|---|
-| **Laser Polishing of Additively Manufactured Ti-6Al-4V** | Transient 3D enthalpy FEM, pulsed Gaussian heating, capillary surface smoothing, roughness analysis, verification | [Project overview](Ti64-Laser-Polishing/) |
+| **Laser Polishing of Additively Manufactured Ti-6Al-4V** | Transient 3D enthalpy FEM, pulsed Gaussian heating, capillary surface smoothing, roughness analysis, verification | [Overview](Ti64-Laser-Polishing/) · [Report](Ti64-Laser-Polishing/docs/Ti64_laser_polishing_report_final.pdf) · [Presentation](Ti64-Laser-Polishing/docs/Ti64_Laser_Polishing_Presentation_v4.pptx) |
 | **Two-Temperature Response of a Gold Film** | Coupled electron–lattice PDEs, conservative finite differences, stiff MATLAB integration, convergence and energy checks | [Code, report, results](Two-Temperature-Response-of-a-Gold-Film/) |
 | **Fused-Silica Laser FDTD** | 2D Yee-grid electromagnetic solver, carrier generation, Drude response, optical deposition, thermal calculations | [Code and results](Fused-Silica-Laser-FDTD/) |
 | **Physics-Informed Neural Modeling of PDMS Laser Ablation** | Heat-transfer simulation, physics-informed neural networks, coefficient identification, experimental-depth estimation | [Research project](PDMS-Laser-Ablation-PINN/) |
 
 ### Laser polishing of additively manufactured Ti-6Al-4V
+
+**[Project report (PDF)](Ti64-Laser-Polishing/docs/Ti64_laser_polishing_report_final.pdf) · [Project presentation (PowerPoint)](Ti64-Laser-Polishing/docs/Ti64_Laser_Polishing_Presentation_v4.pptx)**
+
 Bertan investigated whether pulsed-laser remelting and modeled surface relaxation could bring rough Ti-6Al-4V surfaces toward a provisional **Sa = 1–2 µm** target. He combined a 3D MATLAB enthalpy-based finite-element model with surface-spectrum analysis of synthetic and publicly available measured height maps. **The proposed 5 W process did not meet the target**; thermal-grid convergence and experimental validation remain limitations. [Methods, findings, and project files →](Ti64-Laser-Polishing/)
 
 ### Two-temperature response of a gold film

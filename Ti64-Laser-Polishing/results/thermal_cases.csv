@@ -1,0 +1,5 @@
+Case,Power_W,Scan_speed_m_s,Passes,Model,Peak_temperature_K,Max_melt_depth_um,Notes
+Proposed_pulsed,5,1,3,3D_thermal_FEM,2441,0.945,Pulse-resolved; not fully mesh-converged
+Proposed_pulse_averaged,5,1,,Pulse_averaged,1732,0,No melt under pulse averaging; not equivalent to pulse-resolved case
+Alternative_10W,10,0.2,1-3,Pulse_averaged,2817,13.3,Parameter interpretation; not experimentally validated
+Alternative_20p1W,20.1,0.2,1-3,Pulse_averaged,4254,28.0,Above boiling; evaporation and recoil omitted

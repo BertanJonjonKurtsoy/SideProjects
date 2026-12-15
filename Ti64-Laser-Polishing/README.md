@@ -35,18 +35,18 @@ These findings are from the final report. Material absorptivity (0.35), beam rad
 
 ## Project materials
 
-**Source provided for this project:** two separate MATLAB workflows, full numerical result files, a 23-page final technical report, and a final presentation.
+**Source provided with this project:** two separate MATLAB workflows, numerical result files, a 23-page technical report, and a final presentation. **GitHub currently contains documentation and two small MATLAB entry/configuration files; the full upload-ready archive is distributed separately.**
 
 - **Original thermal FEM workflow:** `2_matlab_original_model/` contains `START_HERE.m`, `project_config.m`, and `run_project.m`.
 - **Realistic surface workflow:** `3_matlab_realistic_surface/` contains `realistic_surface_analysis.m`, `realistic_surface_config.m`, three measured-map CSV inputs, comparison CSVs, and reproducibility notes.
 - **Figures / data:** `4_results_and_figures/` includes thermal trajectories, melt cross sections, surface maps, and roughness comparisons.
 - **Technical reports:** the final PDF and presentation are provided as separate project materials.
 
-> **Repository upload status:** The narrative and documentation are published here. If the original MATLAB source/large result archives are not yet visible as files in this repository, use the provided project ZIP from the assignment conversation. Do not assume the computations can be reproduced from this README alone.
+> **Repository upload status:** The narrative and documentation are published here. The two large main MATLAB solvers, original PNGs, measured height-map CSVs, PDF report, and presentation have not yet been uploaded to this GitHub directory. The provided project ZIP in the assignment conversation contains the code/results. The entry point in `matlab/` will not run until `run_project.m` is added.
 
 ## Suggested figures
 
-- [Pulse-by-pulse thermal response — report slide 22](../Ti64-Laser-Polishing/) (see uploaded presentation)
+- **Pulse-by-pulse thermal response:** see slide 22 of the supplied presentation
 - Thermal cross-section at the peak (report slide 23)
 - Melt-depth comparison for 5 W, 10 W, and 20.1 W (report slide 24)
 - Measured-map roughness under multiple passes (report slides 28–29)

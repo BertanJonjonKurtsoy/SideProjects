@@ -1,14 +1,38 @@
 # SideProjects
-Please use the links above "BlackScholesSideProjectFinal.pdf" and "LaserEngravingBusinessCardsProjectFinal1.pdf" to view my projects
 
-## Physics-Informed Neural Modeling of PDMS Laser Ablation
+A portfolio of **physics-based modeling, laser-material interactions, scientific computing, and applied engineering** projects by **Bertan Kurtsoy**. Projects include runnable MATLAB code, numerical results, and technical reports where available.
 
-[Explore the MATLAB PINN research project](PDMS-Laser-Ablation-PINN/) — Crank–Nicolson heat-transfer simulation, synthetic four-coefficient PINN validation, nine-fold experimental depth prediction, and an inverse-problem identifiability assessment.
+## Research and computational manufacturing
 
-## Modeling Laser–Material Interactions in Fused Silica Using MATLAB
+| Project | Methods | Explore |
+|---|---|---|
+| **Laser Polishing of Additively Manufactured Ti-6Al-4V** | Transient 3D enthalpy FEM, pulsed Gaussian heating, capillary surface smoothing, roughness analysis, verification | [Project overview](Ti64-Laser-Polishing/) |
+| **Two-Temperature Response of a Gold Film** | Coupled electron–lattice PDEs, conservative finite differences, stiff MATLAB integration, convergence and energy checks | [Code, report, results](Two-Temperature-Response-of-a-Gold-Film/) |
+| **Fused-Silica Laser FDTD** | 2D Yee-grid electromagnetic solver, carrier generation, Drude response, optical deposition, thermal calculations | [Code and results](Fused-Silica-Laser-FDTD/) |
+| **Physics-Informed Neural Modeling of PDMS Laser Ablation** | Heat-transfer simulation, physics-informed neural networks, coefficient identification, experimental-depth estimation | [Research project](PDMS-Laser-Ablation-PINN/) |
 
-[Explore the pulsed-laser FDTD project](Fused-Silica-Laser-FDTD/) — 2D electromagnetic scattering, coupled carrier-density and energy-deposition models, lateral-grid comparison, and thermal/surface-recession estimates for a flat versus Gaussian-indented fused-silica surface.
+### Laser polishing of additively manufactured Ti-6Al-4V
+Bertan investigated whether pulsed-laser remelting and modeled surface relaxation could bring rough Ti-6Al-4V surfaces toward a provisional **Sa = 1–2 µm** target. He combined a 3D MATLAB enthalpy-based finite-element model with surface-spectrum analysis of synthetic and publicly available measured height maps. **The proposed 5 W process did not meet the target**; thermal-grid convergence and experimental validation remain limitations. [Methods, findings, and project files →](Ti64-Laser-Polishing/)
 
-## Two-Temperature Response of a Gold Film
+### Two-temperature response of a gold film
+Bertan simulated a **200 fs pulse** on a **50 nm gold film**, solving nonlinear coupled electron and lattice energy equations. The model predicted a **3,339.52 K** peak front electron temperature and approximate **1,553 K** long-time equilibrium, with mesh/time refinement and energy conservation diagnostics. [View the MATLAB model →](Two-Temperature-Response-of-a-Gold-Film/)
 
-[Explore the MATLAB two-temperature model](Two-Temperature-Response-of-a-Gold-Film/) — A 200 fs laser pulse heats a 50 nm gold film. Compare electron and lattice temperatures at both surfaces, inspect the full temperature fields, and review the energy balance and convergence checks.
+### Pulsed laser response of fused silica
+A 2D finite-difference time-domain study of a flat interface versus a Gaussian indentation, including electromagnetic field interference, photoionization/Drude coupling, energy deposition, and a single-pulse surface-removal screen. [Explore FDTD source and results →](Fused-Silica-Laser-FDTD/)
+
+### Physics-informed modeling of PDMS laser ablation
+Heat-transfer modeling and PINN-based coefficient recovery and discrepancy analysis, including tests against limited experimental depth data and identifiability considerations. [Explore the PINN project →](PDMS-Laser-Ablation-PINN/)
+
+## Other projects
+
+- **[Black–Scholes Side Project — Report (PDF)](BlackScholesSideProjectFinal.pdf)** — Quantitative finance / options-pricing project report.
+- **[Laser-Engraved Business Cards — Project Report (PDF)](LaserEngravingBusinessCardsProjectFinal1.pdf)** — Laser fabrication and process-design project.
+- **[Trading Days Until Option Expiration — VBA Module (PDF)](2024TradingDaysUntilOptionContractExpirationVBAmodule.pdf)** — VBA work associated with option expiration calendars.
+
+## Reading and reuse
+
+Each project README explains its computational approach, available files, assumptions, key results, and limitations. **Numerical verification is not the same as experimental validation.** The models and results are research/coursework artifacts, not certified manufacturing process recipes.
+
+**Tools:** MATLAB · Python · numerical PDEs · FEM/FDTD · machine learning · surface metrology · process modeling
+
+**Author:** Bertan Kurtsoy · Rutgers University, Industrial & Systems Engineering

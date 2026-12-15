@@ -26,6 +26,11 @@ A 2D finite-difference time-domain study of a flat interface versus a Gaussian i
 ### Physics-informed modeling of PDMS laser ablation
 Heat-transfer modeling and PINN-based coefficient recovery and discrepancy analysis, including tests against limited experimental depth data and identifiability considerations. [Explore the PINN project →](PDMS-Laser-Ablation-PINN/)
 
+## Industrial engineering and operations research
+
+- **[Rutgers Student Stress Analysis](Rutgers-Student-Stress-Analysis/)** — Survey of 162 students, statistical testing, and regression analysis to examine factors associated with stress. [Presentation](Rutgers-Student-Stress-Analysis/Rutgers_Stress_Research_Presentation.pptx)
+- **[Pharmacy Queueing Analysis](Pharmacy-Queueing-Analysis/)** — Compared M/M/1 and M/G/1 models using observed pharmacy pickup-counter data to evaluate waiting times and staffing. [Presentation](Pharmacy-Queueing-Analysis/QueuingProject_MM1Jits.pptx)
+
 ## Other projects
 
 - **[Black–Scholes Side Project — Report (PDF)](BlackScholesSideProjectFinal.pdf)** — Quantitative finance / options-pricing project report.
